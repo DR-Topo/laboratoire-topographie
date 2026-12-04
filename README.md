@@ -1,2 +1,2 @@
-# laboratoire de topographie
+# Laboratoire de topographie
 Laboratoire pédagogique interactif de topographie et de géométrie appliquée.
